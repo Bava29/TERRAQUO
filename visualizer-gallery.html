@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>TERRAQUO</title>
+
+    <meta name="description"
+        content="Explore premium tiles, marble collections and modern sanitaryware at TERRAQUO. Discover elegant surfaces for your dream spaces.">
+
+    <meta name="keywords"
+        content="Tiles, Sanitaryware, Floor Tiles, Wall Tiles, Bathroom Tiles, Marble, Bathroom Accessories">
+
+    <meta name="author" content="TERRAQUO">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#303234">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="TERRAQUO">
+
+    <meta property="og:description" content="Discover premium tile collections and luxury sanitaryware.">
+
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+     HEADER START
+============================== -->
+
+    <header class="tq-header">
+
+        <div class="tq-header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="tq-logo">
+                <img src="images/logo.png" alt="TERRAQUO Logo">
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="tq-navigation" id="tqNavigation">
+
+                <ul class="tq-nav-list">
+
+                    <li class="tq-nav-item">
+                        <a href="index.html" class="tq-nav-link">
+                            Home 1
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="home-2.html" class="tq-nav-link">
+                            Home 2
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="about.html" class="tq-nav-link">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="products.html" class="tq-nav-link">
+                            Products
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="visualizer-gallery.html" class="tq-nav-link active">
+                            Visualizer Gallery
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="contact.html" class="tq-nav-link">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- DESKTOP ACTIONS -->
+            <div class="tq-header-actions">
+
+                <!-- DARK MODE -->
+                <button class="tq-icon-btn" id="tqDarkToggle" aria-label="Toggle dark mode" title="Dark Mode">
+
+                    <i data-lucide="moon" class="tq-moon-icon"></i>
+                    <i data-lucide="sun" class="tq-sun-icon"></i>
+
+                </button>
+
+
+                <!-- RTL MODE -->
+                <button class="tq-icon-btn" id="tqRtlToggle" aria-label="Toggle RTL mode" title="Toggle RTL">
+
+                    <i data-lucide="arrow-left-right"></i>
+
+                </button>
+
+
+                <!-- LOGIN -->
+                <a href="login.html" class="tq-login-btn">
+                    <span>Login</span>
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="tq-menu-toggle" id="tqMenuToggle" aria-label="Open menu" aria-expanded="false"
+                aria-controls="tqMobilePanel">
+
+                <i data-lucide="menu" class="tq-menu-icon"></i>
+                <i data-lucide="x" class="tq-close-icon"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE / TABLET MENU PANEL -->
+        <div class="tq-mobile-panel" id="tqMobilePanel">
+
+            <nav class="tq-mobile-navigation">
+
+                <ul class="tq-mobile-nav-list">
+
+                    <li>
+                        <a href="index.html">Home 1</a>
+                    </li>
+
+                    <li>
+                        <a href="home-2.html">Home 2</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Products</a>
+                    </li>
+
+                    <li>
+                        <a href="visualizer-gallery.html" class="active">Visualizer Gallery</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- MOBILE ACTIONS -->
+            <div class="tq-mobile-actions">
+
+                <div class="tq-mobile-settings">
+
+                    <!-- DARK MODE -->
+                    <button class="tq-mobile-setting-btn" id="tqMobileDarkToggle">
+
+                        <i data-lucide="moon" class="tq-moon-icon"></i>
+                        <i data-lucide="sun" class="tq-sun-icon"></i>
+
+                        <span class="tq-dark-label">Dark Mode</span>
+
+                    </button>
+
+
+                    <!-- RTL MODE -->
+                    <button class="tq-mobile-setting-btn" id="tqMobileRtlToggle">
+
+                        <i data-lucide="arrow-left-right"></i>
+
+                        <span class="tq-rtl-label">RTL Mode</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- MOBILE LOGIN -->
+                <a href="login.html" class="tq-mobile-login">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- HEADER END -->
+
+
+    <!-- 01. ABOUT HERO -->
+    <section class="tq-about-hero">
+
+        <img src="images/v-hero.jpg" alt="Luxury modern interior with premium tiles" class="tq-about-hero-bg">
+
+        <div class="tq-about-hero-overlay"></div>
+
+        <div class="tq-about-hero-content">
+            <span class="tq-about-hero-label">THE ART OF VISUALIZATION</span>
+
+            <h1>Visualize Your Space.<br>Discover Your Style.</h1>
+
+            <p>
+                Explore inspiring interiors and visualize how thoughtfully selected tiles can transform your floors,
+                walls and living spaces.
+            </p>
+        </div>
+
+    </section>
+
+
+    <section class="tq-space-explorer" id="tq-space-explorer">
+
+        <div class="tq-space-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="tq-space-sidebar">
+
+                <span class="tq-space-eyebrow">EXPLORE SPACES</span>
+
+                <h2 class="tq-space-heading">
+                    Design Ideas<br>
+                    for Every Space
+                </h2>
+
+                <p class="tq-space-description">
+                    Choose a room, explore curated looks and visualize
+                    tile designs in real settings.
+                </p>
+
+                <!-- ROOM SELECTOR -->
+                <div class="tq-room-selector">
+
+                    <button class="tq-room-option active" data-room="bathroom">
+                        <i data-lucide="bath"></i>
+                        <span class="tq-room-name">Bathroom</span>
+                        <span class="tq-room-count">36 Designs</span>
+                        <i data-lucide="arrow-right" class="tq-gallery-room-arrow"></i>
+                    </button>
+
+                    <button class="tq-room-option" data-room="kitchen">
+                        <i data-lucide="cooking-pot"></i>
+                        <span class="tq-room-name">Kitchen</span>
+                        <span class="tq-room-count">28 Designs</span>
+                        <i data-lucide="arrow-right" class="tq-gallery-room-arrow"></i>
+                    </button>
+
+                    <button class="tq-room-option" data-room="living">
+                        <i data-lucide="sofa"></i>
+                        <span class="tq-room-name">Living Room</span>
+                        <span class="tq-room-count">42 Designs</span>
+                        <i data-lucide="arrow-right" class="tq-gallery-room-arrow"></i>
+                    </button>
+
+                    <button class="tq-room-option" data-room="bedroom">
+                        <i data-lucide="bed-double"></i>
+                        <span class="tq-room-name">Bedroom</span>
+                        <span class="tq-room-count">24 Designs</span>
+                        <i data-lucide="arrow-right" class="tq-gallery-room-arrow"></i>
+                    </button>
+
+                    <button class="tq-room-option" data-room="outdoor">
+                        <i data-lucide="trees"></i>
+                        <span class="tq-room-name">Outdoor</span>
+                        <span class="tq-room-count">18 Designs</span>
+                        <i data-lucide="arrow-right" class="tq-gallery-room-arrow"></i>
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- MAIN IMAGE PREVIEW -->
+            <div class="tq-space-main">
+
+                <div class="tq-space-image-wrapper">
+
+                    <img src="images/space-bathroom-1.jpg" alt="Luxury bathroom tile design" class="tq-space-main-image"
+                        id="tqSpaceMainImage">
+
+                    <div class="tq-space-image-overlay"></div>
+
+                    <!-- IMAGE LABEL -->
+                    <div class="tq-space-image-label">
+                        <span id="tqSpaceRoomLabel">Bathroom</span>
+                        <span class="tq-label-dot">•</span>
+                        <span id="tqSpaceDesignNumber">36 Designs</span>
+                    </div>
+
+                    <!-- PREVIOUS BUTTON -->
+                    <button class="tq-space-nav tq-space-prev" id="tqSpacePrev" aria-label="Previous design">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+
+                    <!-- NEXT BUTTON -->
+                    <button class="tq-space-nav tq-space-next" id="tqSpaceNext" aria-label="Next design">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+
+                    <!-- BOTTOM CONTENT -->
+                    <div class="tq-space-image-bottom">
+
+                        <div class="tq-space-pagination" id="tqSpacePagination">
+                        </div>
+
+                        <a href="#" class="tq-try-visualizer">
+                            <i data-lucide="scan"></i>
+                            <span>Try in Visualizer</span>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- RIGHT THUMBNAILS -->
+            <div class="tq-space-thumbnails">
+
+                <button class="tq-space-thumb active" data-index="0" aria-label="View design 1">
+                    <img src="images/space-bathroom-1.jpg" alt="Bathroom design 1">
+                    <span class="tq-thumb-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                </button>
+
+                <button class="tq-space-thumb" data-index="1" aria-label="View design 2">
+                    <img src="images/space-bathroom-2.jpg" alt="Bathroom design 2">
+                    <span class="tq-thumb-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                </button>
+
+                <button class="tq-space-thumb" data-index="2" aria-label="View design 3">
+                    <img src="images/space-bathroom-3.jpg" alt="Bathroom design 3">
+                    <span class="tq-thumb-check">
+                        <i data-lucide="check"></i>
+                    </span>
+                </button>
+
+                <button class="tq-thumb-scroll" id="tqThumbNext" aria-label="Next thumbnails">
+                    <i data-lucide="chevron-down"></i>
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="tq-interactive-section" id="tq-interactive-visualizer">
+
+        <div class="tq-interactive-container">
+
+            <!-- LEFT VISUALIZER WORKSPACE -->
+            <div class="tq-visualizer-workspace">
+
+                <div class="tq-visualizer-scene" id="tqVisualizerScene">
+
+                    <!-- MAIN ROOM IMAGE -->
+                    <img src="images/visualizer-living-room.jpg" alt="Modern living room tile visualization"
+                        class="tq-visualizer-room-image">
+
+                    <!-- FLOOR TEXTURE OVERLAY -->
+                    <div class="tq-floor-overlay" id="tqFloorOverlay"></div>
+
+                    <!-- WALL TEXTURE OVERLAY -->
+                    <div class="tq-wall-overlay" id="tqWallOverlay"></div>
+
+                    <!-- FLOOR HOTSPOT -->
+                    <button class="tq-visualizer-hotspot tq-floor-hotspot active" data-surface="floor">
+                        <span class="tq-hotspot-dot"></span>
+                        Floor Tile
+                    </button>
+
+                    <!-- WALL HOTSPOT -->
+                    <button class="tq-visualizer-hotspot tq-wall-hotspot" data-surface="wall">
+                        <span class="tq-hotspot-dot"></span>
+                        Wall Tile
+                    </button>
+
+                    <!-- FLOATING TOOLBAR -->
+                    <div class="tq-visualizer-toolbar">
+
+                        <button class="tq-tool-btn active" data-tool="tiles">
+                            <i data-lucide="layers"></i>
+                            <span>Tiles</span>
+                        </button>
+
+                        <button class="tq-tool-btn" data-tool="colors">
+                            <i data-lucide="droplet"></i>
+                            <span>Colors</span>
+                        </button>
+
+                        <button class="tq-tool-btn" data-tool="patterns">
+                            <i data-lucide="grid-2x2"></i>
+                            <span>Patterns</span>
+                        </button>
+
+                        <button class="tq-tool-btn" data-tool="spaces">
+                            <i data-lucide="layout-grid"></i>
+                            <span>Spaces</span>
+                        </button>
+
+                    </div>
+
+                    <!-- TOOL PANEL -->
+                    <div class="tq-visualizer-tool-panel" id="tqToolPanel">
+
+                        <div class="tq-tool-panel-heading">
+                            <span id="tqToolPanelTitle">Choose Your Tile</span>
+                            <button type="button" id="tqCloseToolPanel" aria-label="Close panel">
+                                <i data-lucide="x"></i>
+                            </button>
+                        </div>
+
+                        <div class="tq-tool-panel-content" id="tqToolPanelContent"></div>
+
+                    </div>
+
+                    <!-- BOTTOM TILE SELECTOR -->
+                    <div class="tq-visualizer-swatches">
+
+                        <button class="tq-swatch-arrow" id="tqSwatchPrev" aria-label="Previous tiles">
+                            <i data-lucide="chevron-left"></i>
+                        </button>
+
+                        <div class="tq-swatch-list" id="tqSwatchList">
+
+                            <button class="tq-swatch active" data-tile="marble-white" aria-label="White marble tile">
+                                <img src="images/tile-marble-white.jpg" alt="White marble tile">
+                            </button>
+
+                            <button class="tq-swatch" data-tile="stone-grey" aria-label="Grey stone tile">
+                                <img src="images/tile-stone-grey.jpg" alt="Grey stone tile">
+                            </button>
+
+                            <button class="tq-swatch" data-tile="beige-marble" aria-label="Beige marble tile">
+                                <img src="images/tile-beige-marble.jpg" alt="Beige marble tile">
+                            </button>
+
+                            <button class="tq-swatch" data-tile="dark-marble" aria-label="Dark marble tile">
+                                <img src="images/tile-dark-marble.jpg" alt="Dark marble tile">
+                            </button>
+
+                        </div>
+
+                        <button class="tq-swatch-arrow" id="tqSwatchNext" aria-label="Next tiles">
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CONTENT -->
+            <div class="tq-interactive-content">
+
+                <span class="tq-interactive-eyebrow">
+                    INTERACTIVE VISUALIZER
+                </span>
+
+                <h2 class="tq-interactive-heading">
+                    Visualize Tiles in
+                    <span>Your Own Style</span>
+                </h2>
+
+                <p class="tq-interactive-description">
+                    Experiment with different tile designs, finishes
+                    and combinations to find the perfect look for your space.
+                </p>
+
+                <!-- STEPS -->
+                <div class="tq-visualizer-steps">
+
+                    <div class="tq-visualizer-step">
+                        <div class="tq-step-icon">
+                            <i data-lucide="sofa"></i>
+                        </div>
+                        <span>Select a Space</span>
+                    </div>
+
+                    <div class="tq-step-divider"></div>
+
+                    <div class="tq-visualizer-step">
+                        <div class="tq-step-icon">
+                            <i data-lucide="diamond"></i>
+                        </div>
+                        <span>Choose a Tile</span>
+                    </div>
+
+                    <div class="tq-step-divider"></div>
+
+                    <div class="tq-visualizer-step">
+                        <div class="tq-step-icon">
+                            <i data-lucide="eye"></i>
+                        </div>
+                        <span>See It Instantly</span>
+                    </div>
+
+                </div>
+
+                <!-- SELECTED TILE INFO -->
+                <div class="tq-selected-tile-info">
+                    <span class="tq-selected-label">CURRENT SELECTION</span>
+                    <h3 id="tqSelectedTileName">White Calacatta Marble</h3>
+                    <p id="tqSelectedSurface">Applied to Floor</p>
+                </div>
+
+                <!-- CTA -->
+                <a href="contact.html" class="tq-open-visualizer">
+                    <i data-lucide="scan"></i>
+                    <span>Book a Design Consultation</span>
+                    <i data-lucide="arrow-right" class="tq-cta-arrow"></i>
+                </a>
+
+                <!-- RESET -->
+                <button type="button" class="tq-visualizer-reset" id="tqVisualizerReset">
+                    <i data-lucide="rotate-ccw"></i>
+                    Reset View
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="tq-how-it-works">
+
+        <div class="tq-how-container">
+
+            <!-- SECTION HEADING -->
+            <div class="tq-how-heading">
+
+                <span class="tq-how-eyebrow">SIMPLE PROCESS</span>
+
+                <h2>How the <span>Visualizer Works</span></h2>
+
+                <p>
+                    Bring your ideas to life in just a few easy steps.
+                    Explore designs, experiment with finishes and discover
+                    the perfect look for your space.
+                </p>
+
+            </div>
+
+
+            <!-- PROCESS CARDS -->
+            <div class="tq-process-grid">
+
+                <!-- STEP 01 -->
+                <article class="tq-process-card">
+
+                    <div class="tq-process-image">
+                        <img src="images/how-select-space.jpg" alt="Selecting a room for tile visualization">
+
+                        <span class="tq-process-number">01</span>
+
+                        <div class="tq-process-image-icon">
+                            <i data-lucide="house"></i>
+                        </div>
+                    </div>
+
+                    <div class="tq-process-content">
+
+                        <span class="tq-process-label">STEP ONE</span>
+
+                        <h3>Select a Space</h3>
+
+                        <p>
+                            Choose the room you want to design or renovate
+                            and start exploring possibilities.
+                        </p>
+
+                    </div>
+
+                    <span class="tq-process-arrow">
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </article>
+
+
+                <!-- STEP 02 -->
+                <article class="tq-process-card">
+
+                    <div class="tq-process-image">
+                        <img src="images/how-choose-tiles.jpg" alt="Premium tile samples and finishes">
+
+                        <span class="tq-process-number">02</span>
+
+                        <div class="tq-process-image-icon">
+                            <i data-lucide="layers"></i>
+                        </div>
+                    </div>
+
+                    <div class="tq-process-content">
+
+                        <span class="tq-process-label">STEP TWO</span>
+
+                        <h3>Choose Your Tiles</h3>
+
+                        <p>
+                            Explore different tile designs, colours,
+                            textures and finishes for your space.
+                        </p>
+
+                    </div>
+
+                    <span class="tq-process-arrow">
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </article>
+
+
+                <!-- STEP 03 -->
+                <article class="tq-process-card">
+
+                    <div class="tq-process-image">
+                        <img src="images/how-visualize.jpg" alt="Room tile visualization preview">
+
+                        <span class="tq-process-number">03</span>
+
+                        <div class="tq-process-image-icon">
+                            <i data-lucide="scan-eye"></i>
+                        </div>
+                    </div>
+
+                    <div class="tq-process-content">
+
+                        <span class="tq-process-label">STEP THREE</span>
+
+                        <h3>Visualize Instantly</h3>
+
+                        <p>
+                            Preview your selected tile combinations
+                            and see how they transform your room.
+                        </p>
+
+                    </div>
+
+                    <span class="tq-process-arrow">
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </article>
+
+
+                <!-- STEP 04 -->
+                <article class="tq-process-card">
+
+                    <div class="tq-process-image">
+                        <img src="images/how-finalize.jpg" alt="Completed luxury tiled interior">
+
+                        <span class="tq-process-number">04</span>
+
+                        <div class="tq-process-image-icon">
+                            <i data-lucide="check-check"></i>
+                        </div>
+                    </div>
+
+                    <div class="tq-process-content">
+
+                        <span class="tq-process-label">STEP FOUR</span>
+
+                        <h3>Finalize Your Design</h3>
+
+                        <p>
+                            Finalize your preferred look and connect
+                            with our team to plan your project.
+                        </p>
+
+                    </div>
+
+                    <span class="tq-process-arrow">
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </article>
+
+            </div>
+
+
+            <!-- BOTTOM CTA -->
+            <div class="tq-how-cta">
+
+                <div class="tq-how-cta-content">
+                    <span>YOUR SPACE. YOUR STYLE.</span>
+                    <h3>Ready to bring your vision to life?</h3>
+                </div>
+
+                <a href="#tq-interactive-visualizer" class="tq-how-cta-btn">
+                    Try the Visualizer
+                    <i data-lucide="arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="tq-testimonials-section">
+
+        <div class="tq-testimonials-container">
+
+            <!-- SECTION HEADING -->
+            <div class="tq-testimonials-heading">
+
+                <span class="tq-testimonials-eyebrow">
+                    CUSTOMER EXPERIENCES
+                </span>
+
+                <h2>
+                    What Our Customers <span>Say</span>
+                </h2>
+
+                <p>
+                    Discover how our tile collections and design guidance
+                    have helped customers bring their dream spaces to life.
+                </p>
+
+            </div>
+
+
+            <!-- TESTIMONIAL SLIDER -->
+            <div class="tq-testimonial-slider">
+
+                <div class="tq-testimonial-track" id="tqTestimonialTrack">
+
+                    <!-- CARD 01 -->
+                    <article class="tq-testimonial-card">
+
+                        <div class="tq-testimonial-image">
+                            <img src="images/testimonial-bathroom.jpg" alt="Completed luxury bathroom tile project">
+
+                            <span class="tq-testimonial-project">
+                                BATHROOM PROJECT
+                            </span>
+                        </div>
+
+                        <div class="tq-testimonial-content">
+
+                            <div class="tq-gallery-testimonial-stars" aria-label="5 out of 5 stars">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+
+                            <span class="tq-gallery-testimonial-quote">
+                                “
+                            </span>
+
+                            <p class="tq-gallery-testimonial-review">
+                                The tile visualizer made it so easy to
+                                explore different designs and choose the
+                                perfect tiles for our bathroom.
+                            </p>
+
+                            <div class="tq-testimonial-customer">
+
+                                <div class="tq-customer-avatar">
+                                    <img src="images/customer-avatar-01.jpg" alt="Customer portrait">
+                                </div>
+
+                                <div class="tq-customer-details">
+                                    <h3>Priya R.</h3>
+                                    <span>Chennai</span>
+                                </div>
+
+                                <span class="tq-customer-mark">
+                                    <i data-lucide="quote"></i>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CARD 02 -->
+                    <article class="tq-testimonial-card">
+
+                        <div class="tq-testimonial-image">
+                            <img src="images/testimonial-living-room.jpg"
+                                alt="Completed luxury living room tile project">
+
+                            <span class="tq-testimonial-project">
+                                LIVING ROOM PROJECT
+                            </span>
+                        </div>
+
+                        <div class="tq-testimonial-content">
+
+                            <div class="tq-gallery-testimonial-stars" aria-label="5 out of 5 stars">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+
+                            <span class="tq-gallery-testimonial-quote">
+                                “
+                            </span>
+
+                            <p class="tq-gallery-testimonial-review">
+                                We explored several styles before making
+                                our decision. Seeing the designs together
+                                made choosing much easier.
+                            </p>
+
+                            <div class="tq-testimonial-customer">
+
+                                <div class="tq-customer-avatar">
+                                    <img src="images/customer-avatar-02.jpg" alt="Customer portrait">
+                                </div>
+
+                                <div class="tq-customer-details">
+                                    <h3>Arun K.</h3>
+                                    <span>Coimbatore</span>
+                                </div>
+
+                                <span class="tq-customer-mark">
+                                    <i data-lucide="quote"></i>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CARD 03 -->
+                    <article class="tq-testimonial-card">
+
+                        <div class="tq-testimonial-image">
+                            <img src="images/testimonial-kitchen.jpg" alt="Completed modern kitchen tile project">
+
+                            <span class="tq-testimonial-project">
+                                KITCHEN PROJECT
+                            </span>
+                        </div>
+
+                        <div class="tq-testimonial-content">
+
+                            <div class="tq-gallery-testimonial-stars" aria-label="5 out of 5 stars">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+
+                            <span class="tq-gallery-testimonial-quote">
+                                “
+                            </span>
+
+                            <p class="tq-gallery-testimonial-review">
+                                Comparing different tile finishes helped
+                                us find a combination that worked beautifully
+                                with our kitchen interiors.
+                            </p>
+
+                            <div class="tq-testimonial-customer">
+
+                                <div class="tq-customer-avatar">
+                                    <img src="images/customer-avatar-03.jpg" alt="Customer portrait">
+                                </div>
+
+                                <div class="tq-customer-details">
+                                    <h3>Meera S.</h3>
+                                    <span>Chennai</span>
+                                </div>
+
+                                <span class="tq-customer-mark">
+                                    <i data-lucide="quote"></i>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="tq-showroom-visit">
+
+        <div class="tq-showroom-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="tq-showroom-content">
+
+                <span class="tq-showroom-eyebrow">
+                    EXPERIENCE IN PERSON
+                </span>
+
+                <h2 class="tq-showroom-heading">
+                    Visit Our
+                    <span>Showroom</span>
+                </h2>
+
+                <p class="tq-showroom-description">
+                    Explore a wide range of tiles, sanitaryware and
+                    bathroom solutions at our experience centre.
+                    Feel the textures, see the finishes and get
+                    expert guidance for your space.
+                </p>
+
+
+                <!-- SHOWROOM BENEFITS -->
+                <div class="tq-showroom-benefits">
+
+                    <div class="tq-showroom-benefit">
+                        <span class="tq-benefit-icon">
+                            <i data-lucide="layout-grid"></i>
+                        </span>
+                        <span>Wide Tile Collection</span>
+                    </div>
+
+                    <div class="tq-showroom-benefit">
+                        <span class="tq-benefit-icon">
+                            <i data-lucide="bath"></i>
+                        </span>
+                        <span>Sanitaryware Range</span>
+                    </div>
+
+                    <div class="tq-showroom-benefit">
+                        <span class="tq-benefit-icon">
+                            <i data-lucide="users"></i>
+                        </span>
+                        <span>Expert Consultation</span>
+                    </div>
+
+                    <div class="tq-showroom-benefit">
+                        <span class="tq-benefit-icon">
+                            <i data-lucide="car-front"></i>
+                        </span>
+                        <span>Ample Parking</span>
+                    </div>
+
+                </div>
+
+
+                <!-- CTA BUTTONS -->
+                <div class="tq-showroom-actions">
+
+                    <a href="contact.html#contact-form" class="tq-showroom-primary-btn">
+
+                        <i data-lucide="calendar-days"></i>
+
+                        <span>Book a Showroom Visit</span>
+
+                        <i data-lucide="arrow-right" class="tq-showroom-btn-arrow"></i>
+
+                    </a>
+
+                    <!-- Replace # with your actual showroom Google Maps URL -->
+                    <a href="#showroom-location" class="tq-showroom-secondary-btn">
+
+                        <i data-lucide="map-pin"></i>
+
+                        <span>Get Directions</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SHOWROOM IMAGE -->
+            <div class="tq-showroom-visual">
+
+                <img src="images/terraquo-showroom.jpg" alt="TERRAQUO premium tiles and sanitaryware showroom"
+                    class="tq-showroom-main-image">
+
+                <div class="tq-showroom-image-overlay"></div>
+
+                <!-- SHOWROOM BRAND -->
+                <div class="tq-showroom-brand">
+                    <span class="tq-showroom-brand-icon">
+                        <i data-lucide="flower-2"></i>
+                    </span>
+
+                    <h3>TERRAQUO</h3>
+                    <p>Tiles &amp; Sanitaryware</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+     FOOTER START
+============================== -->
+
+    <footer class="tq-footer">
+
+        <div class="tq-footer-container">
+
+            <div class="tq-footer-main">
+
+                <!-- BRAND COLUMN -->
+                <div class="tq-footer-brand">
+
+                    <a href="index.html" class="tq-footer-logo">
+                        <img src="images/logo-white.png" alt="TERRAQUO Logo">
+                    </a>
+
+                    <p class="tq-footer-description">
+                        Transform your spaces with premium tiles,
+                        elegant surfaces and modern sanitaryware.
+                        Discover quality and style that redefine
+                        every corner of your home.
+                    </p>
+
+                    <div class="tq-footer-socials">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="Pinterest">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="tq-footer-column">
+
+                    <h3 class="tq-footer-title">Quick Links</h3>
+
+                    <ul class="tq-footer-links">
+
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home-2.html">Home 2</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="visualizer-gallery.html">Visualizer Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- COLLECTIONS -->
+                <div class="tq-footer-column">
+
+                    <h3 class="tq-footer-title">Our Collections</h3>
+
+                    <ul class="tq-footer-links">
+
+                        <li><a href="products.html">Floor Tiles</a></li>
+                        <li><a href="products.html">Wall Tiles</a></li>
+                        <li><a href="products.html">Marble & Stone</a></li>
+                        <li><a href="products.html">Kitchen Tiles</a></li>
+                        <li><a href="products.html">Bathroom Tiles</a></li>
+                        <li><a href="products.html">Sanitaryware</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT COLUMN -->
+                <div class="tq-footer-column tq-footer-contact">
+
+                    <h3 class="tq-footer-title">Get In Touch</h3>
+
+                    <ul class="tq-contact-list">
+
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>
+                                Your Showroom Address,<br>
+                                Your City, Your State
+                            </span>
+                        </li>
+
+                        <li>
+                            <i data-lucide="phone"></i>
+                            <a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a>
+                        </li>
+
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:info@terraquo.com">
+                                info@terraquo.com
+                            </a>
+                        </li>
+
+                        <li>
+                            <i data-lucide="clock"></i>
+                            <span>
+                                Mon - Sat: 9:00 AM - 8:00 PM
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="tq-footer-bottom">
+
+                <p>
+                    © 2026 TERRAQUO. All Rights Reserved.
+                </p>
+
+                <div class="tq-footer-bottom-links">
+
+                    <a href="#">Privacy Policy</a>
+
+                    <span></span>
+
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- FOOTER END -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

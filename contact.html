@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>TERRAQUO</title>
+
+    <meta name="description"
+        content="Explore premium tiles, marble collections and modern sanitaryware at TERRAQUO. Discover elegant surfaces for your dream spaces.">
+
+    <meta name="keywords"
+        content="Tiles, Sanitaryware, Floor Tiles, Wall Tiles, Bathroom Tiles, Marble, Bathroom Accessories">
+
+    <meta name="author" content="TERRAQUO">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#303234">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="TERRAQUO">
+
+    <meta property="og:description" content="Discover premium tile collections and luxury sanitaryware.">
+
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+     HEADER START
+============================== -->
+
+    <header class="tq-header">
+
+        <div class="tq-header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="tq-logo">
+                <img src="images/logo.png" alt="TERRAQUO Logo">
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="tq-navigation" id="tqNavigation">
+
+                <ul class="tq-nav-list">
+
+                    <li class="tq-nav-item">
+                        <a href="index.html" class="tq-nav-link">
+                            Home 1
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="home-2.html" class="tq-nav-link">
+                            Home 2
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="about.html" class="tq-nav-link">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="products.html" class="tq-nav-link">
+                            Products
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="visualizer-gallery.html" class="tq-nav-link">
+                            Visualizer Gallery
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="contact.html" class="tq-nav-link active">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- DESKTOP ACTIONS -->
+            <div class="tq-header-actions">
+
+                <!-- DARK MODE -->
+                <button class="tq-icon-btn" id="tqDarkToggle" aria-label="Toggle dark mode" title="Dark Mode">
+
+                    <i data-lucide="moon" class="tq-moon-icon"></i>
+                    <i data-lucide="sun" class="tq-sun-icon"></i>
+
+                </button>
+
+
+                <!-- RTL MODE -->
+                <button class="tq-icon-btn" id="tqRtlToggle" aria-label="Toggle RTL mode" title="Toggle RTL">
+
+                    <i data-lucide="arrow-left-right"></i>
+
+                </button>
+
+
+                <!-- LOGIN -->
+                <a href="login.html" class="tq-login-btn">
+                    <span>Login</span>
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="tq-menu-toggle" id="tqMenuToggle" aria-label="Open menu" aria-expanded="false"
+                aria-controls="tqMobilePanel">
+
+                <i data-lucide="menu" class="tq-menu-icon"></i>
+                <i data-lucide="x" class="tq-close-icon"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE / TABLET MENU PANEL -->
+        <div class="tq-mobile-panel" id="tqMobilePanel">
+
+            <nav class="tq-mobile-navigation">
+
+                <ul class="tq-mobile-nav-list">
+
+                    <li>
+                        <a href="index.html">Home 1</a>
+                    </li>
+
+                    <li>
+                        <a href="home-2.html">Home 2</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Products</a>
+                    </li>
+
+                    <li>
+                        <a href="visualizer-gallery.html">Visualizer Gallery</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html" class="active">Contact</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- MOBILE ACTIONS -->
+            <div class="tq-mobile-actions">
+
+                <div class="tq-mobile-settings">
+
+                    <!-- DARK MODE -->
+                    <button class="tq-mobile-setting-btn" id="tqMobileDarkToggle">
+
+                        <i data-lucide="moon" class="tq-moon-icon"></i>
+                        <i data-lucide="sun" class="tq-sun-icon"></i>
+
+                        <span class="tq-dark-label">Dark Mode</span>
+
+                    </button>
+
+
+                    <!-- RTL MODE -->
+                    <button class="tq-mobile-setting-btn" id="tqMobileRtlToggle">
+
+                        <i data-lucide="arrow-left-right"></i>
+
+                        <span class="tq-rtl-label">RTL Mode</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- MOBILE LOGIN -->
+                <a href="login.html" class="tq-mobile-login">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- HEADER END -->
+
+
+    <!-- 01. ABOUT HERO -->
+    <section class="tq-about-hero">
+
+        <img src="images/contact-hero.jpg" alt="Luxury modern interior with premium tiles" class="tq-about-hero-bg">
+
+        <div class="tq-about-hero-overlay"></div>
+
+        <div class="tq-about-hero-content">
+            <span class="tq-about-hero-label">WE'RE HERE TO HELP</span>
+
+            <h1>Let's Start a<br> Conversation.</h1>
+
+            <p>
+                Have a question or planning your next elegant space? We'd love to hear from you.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CONTACT INFORMATION SECTION -->
+    <section class="tq-contact-info-section">
+
+        <div class="tq-contact-info-container">
+
+            <!-- SECTION HEADING -->
+            <div class="tq-contact-info-heading">
+
+                <span class="tq-contact-section-label">GET IN TOUCH</span>
+
+                <h2>We're Always Happy to Hear From You.</h2>
+
+                <p>
+                    Whether you have a question, need product guidance,
+                    or want to visit our showroom, we're here to help.
+                </p>
+
+            </div>
+
+
+            <!-- INFORMATION CARDS -->
+            <div class="tq-contact-info-grid">
+
+                <!-- PHONE -->
+                <div class="tq-contact-info-card">
+
+                    <div class="tq-contact-info-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <span class="tq-contact-info-number">01</span>
+
+                    <h3>Call Us</h3>
+
+                    <p>
+                        Have questions? Speak directly with our team.
+                    </p>
+
+                    <a href="tel:+919876543210">
+                        +91 98765 43210
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="tq-contact-info-card">
+
+                    <div class="tq-contact-info-icon">
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+
+                    <span class="tq-contact-info-number">02</span>
+
+                    <h3>Email Us</h3>
+
+                    <p>
+                        Send us your queries and we'll get back to you.
+                    </p>
+
+                    <a href="mailto:info@terraquo.com">
+                        info@terraquo.com
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- ADDRESS -->
+                <div class="tq-contact-info-card">
+
+                    <div class="tq-contact-info-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <span class="tq-contact-info-number">03</span>
+
+                    <h3>Visit Our Showroom</h3>
+
+                    <p>
+                        Explore our collections and experience the designs.
+                    </p>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Your+Showroom+Address" target="_blank"
+                        rel="noopener noreferrer">
+                        View Location
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- WORKING HOURS -->
+                <div class="tq-contact-info-card">
+
+                    <div class="tq-contact-info-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <span class="tq-contact-info-number">04</span>
+
+                    <h3>Working Hours</h3>
+
+                    <p>
+                        Plan your visit during our showroom hours.
+                    </p>
+
+                    <div class="tq-contact-info-hours">
+                        <span>Mon – Sat</span>
+                        <strong>9:00 AM – 8:00 PM</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="tq-contact-form-section">
+
+        <div class="tq-contact-form-container">
+
+            <!-- LEFT: CONTACT FORM -->
+            <div class="tq-contact-form-wrapper">
+
+                <span class="tq-contact-section-label">SEND US A MESSAGE</span>
+
+                <h2>We'd Love to Hear From You.</h2>
+
+                <p class="tq-contact-form-intro">
+                    Fill out the form below and our team will get in touch
+                    with you to help with your questions and requirements.
+                </p>
+
+                <form class="tq-contact-form" id="tqContactForm">
+
+                    <div class="tq-form-row">
+
+                        <div class="tq-form-group">
+                            <label for="tqName">Full Name <span>*</span></label>
+                            <input type="text" id="tqName" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="tq-form-group">
+                            <label for="tqEmail">Email Address <span>*</span></label>
+                            <input type="email" id="tqEmail" name="email" placeholder="Enter your email address"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="tq-form-row">
+
+                        <div class="tq-form-group">
+                            <label for="tqPhone">Phone Number <span>*</span></label>
+                            <input type="tel" id="tqPhone" name="phone" placeholder="Enter your phone number"
+                                pattern="[0-9+\-\s]{7,18}" required>
+                        </div>
+
+                        <div class="tq-form-group">
+                            <label for="tqSubject">Subject <span>*</span></label>
+
+                            <select id="tqSubject" name="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="Product Enquiry">Product Enquiry</option>
+                                <option value="Tile Collections">Tile Collections</option>
+                                <option value="Sanitaryware">Sanitaryware</option>
+                                <option value="Showroom Visit">Showroom Visit</option>
+                                <option value="Other">Other Enquiry</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="tq-form-group tq-form-message">
+                        <label for="tqMessage">Your Message <span>*</span></label>
+
+                        <textarea id="tqMessage" name="message" placeholder="Tell us how we can help you..." rows="5"
+                            required></textarea>
+                    </div>
+
+
+                    <div class="tq-form-bottom">
+
+                        <p>
+                            <i class="fa-solid fa-lock"></i>
+                            Your information will remain private and secure.
+                        </p>
+
+                        <button type="submit" class="tq-contact-submit">
+                            Send Message
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                    <p class="tq-form-status" id="tqFormStatus" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- RIGHT: CONTACT DETAILS -->
+            <div class="tq-contact-form-side">
+
+                <div class="tq-contact-side-content">
+
+                    <span>LET'S CONNECT</span>
+
+                    <h3>Every Great Space Begins with the Right Conversation.</h3>
+
+                    <p>
+                        Whether you're planning a new home, renovating a room,
+                        or exploring design ideas, we're ready to guide you
+                        towards the right choices.
+                    </p>
+
+                </div>
+
+
+                <div class="tq-contact-side-divider"></div>
+
+
+                <div class="tq-contact-side-note">
+
+                    <div class="tq-contact-side-icon">
+                        <i class="fa-regular fa-lightbulb"></i>
+                    </div>
+
+                    <div>
+                        <h4>Need Help Choosing?</h4>
+
+                        <p>
+                            Tell us about your space and requirements.
+                            Our team will help you explore suitable collections.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="tq-contact-side-bottom">
+                    <span>YOUR SPACE. YOUR STYLE.</span>
+                    <strong>Let's Make It Beautiful.</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOWROOM MAP SECTION -->
+    <section class="tq-contact-map-section">
+
+        <div class="tq-contact-map-container">
+
+            <!-- SECTION HEADING -->
+            <div class="tq-contact-map-heading">
+                <span class="tq-contact-section-label">FIND OUR SHOWROOM</span>
+
+                <h2>Come Visit Us in Person.</h2>
+
+                <p>
+                    Explore our collections, discover new designs, and
+                    experience the quality of our products at our showroom.
+                </p>
+            </div>
+
+
+            <!-- MAP CONTENT -->
+            <div class="tq-contact-map-content">
+
+                <!-- GOOGLE MAP -->
+                <div class="tq-contact-map-frame">
+                    <iframe src="https://www.google.com/maps?q=Madurai,Tamil%20Nadu,India&output=embed" width="100%"
+                        height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="TERRAQUO Showroom Location">
+                    </iframe>
+                </div>
+
+
+                <!-- LOCATION DETAILS -->
+                <div class="tq-contact-map-details">
+
+                    <div class="tq-map-details-top">
+
+                        <div class="tq-map-location-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <span>OUR SHOWROOM</span>
+
+                    </div>
+
+
+                    <h3>Visit TERRAQUO.</h3>
+
+                    <p class="tq-map-description">
+                        Step into our showroom and explore thoughtfully
+                        curated tiles and sanitaryware collections for
+                        every kind of space.
+                    </p>
+
+
+                    <!-- ADDRESS -->
+                    <div class="tq-map-detail-item">
+
+                        <div class="tq-map-detail-icon">
+                            <i class="fa-solid fa-map-pin"></i>
+                        </div>
+
+                        <div>
+                            <h4>Showroom Address</h4>
+
+                            <p>
+                                Your Showroom Address,<br>
+                                Madurai, Tamil Nadu, India.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- HOURS -->
+                    <div class="tq-map-detail-item">
+
+                        <div class="tq-map-detail-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <h4>Opening Hours</h4>
+
+                            <p>
+                                Monday – Saturday<br>
+                                9:00 AM – 8:00 PM
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTACT -->
+                    <div class="tq-map-detail-item">
+
+                        <div class="tq-map-detail-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <h4>Need Directions?</h4>
+
+                            <p>
+                                Call our team for assistance before your visit.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DIRECTIONS BUTTON -->
+                    <a href="https://www.google.com/maps/search/?api=1&query=Madurai+Tamil+Nadu+India" target="_blank"
+                        rel="noopener noreferrer" class="tq-map-directions-btn">
+
+                        Get Directions
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+     FOOTER START
+============================== -->
+
+    <footer class="tq-footer">
+
+        <div class="tq-footer-container">
+
+            <div class="tq-footer-main">
+
+                <!-- BRAND COLUMN -->
+                <div class="tq-footer-brand">
+
+                    <a href="index.html" class="tq-footer-logo">
+                        <img src="images/logo-white.png" alt="TERRAQUO Logo">
+                    </a>
+
+                    <p class="tq-footer-description">
+                        Transform your spaces with premium tiles,
+                        elegant surfaces and modern sanitaryware.
+                        Discover quality and style that redefine
+                        every corner of your home.
+                    </p>
+
+                    <div class="tq-footer-socials">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="Pinterest">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="tq-footer-column">
+
+                    <h3 class="tq-footer-title">Quick Links</h3>
+
+                    <ul class="tq-footer-links">
+
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home-2.html">Home 2</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="visualizer-gallery.html">Visualizer Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- COLLECTIONS -->
+                <div class="tq-footer-column">
+
+                    <h3 class="tq-footer-title">Our Collections</h3>
+
+                    <ul class="tq-footer-links">
+
+                        <li><a href="products.html">Floor Tiles</a></li>
+                        <li><a href="products.html">Wall Tiles</a></li>
+                        <li><a href="products.html">Marble & Stone</a></li>
+                        <li><a href="products.html">Kitchen Tiles</a></li>
+                        <li><a href="products.html">Bathroom Tiles</a></li>
+                        <li><a href="products.html">Sanitaryware</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT COLUMN -->
+                <div class="tq-footer-column tq-footer-contact">
+
+                    <h3 class="tq-footer-title">Get In Touch</h3>
+
+                    <ul class="tq-contact-list">
+
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>
+                                Your Showroom Address,<br>
+                                Your City, Your State
+                            </span>
+                        </li>
+
+                        <li>
+                            <i data-lucide="phone"></i>
+                            <a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a>
+                        </li>
+
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:info@terraquo.com">
+                                info@terraquo.com
+                            </a>
+                        </li>
+
+                        <li>
+                            <i data-lucide="clock"></i>
+                            <span>
+                                Mon - Sat: 9:00 AM - 8:00 PM
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="tq-footer-bottom">
+
+                <p>
+                    © 2026 TERRAQUO. All Rights Reserved.
+                </p>
+
+                <div class="tq-footer-bottom-links">
+
+                    <a href="#">Privacy Policy</a>
+
+                    <span></span>
+
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- FOOTER END -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

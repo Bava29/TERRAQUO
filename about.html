@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>TERRAQUO</title>
+
+    <meta name="description"
+        content="Explore premium tiles, marble collections and modern sanitaryware at TERRAQUO. Discover elegant surfaces for your dream spaces.">
+
+    <meta name="keywords"
+        content="Tiles, Sanitaryware, Floor Tiles, Wall Tiles, Bathroom Tiles, Marble, Bathroom Accessories">
+
+    <meta name="author" content="TERRAQUO">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#303234">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="TERRAQUO">
+
+    <meta property="og:description" content="Discover premium tile collections and luxury sanitaryware.">
+
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+     HEADER START
+============================== -->
+
+    <header class="tq-header">
+
+        <div class="tq-header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="tq-logo">
+                <img src="images/logo.png" alt="TERRAQUO Logo">
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="tq-navigation" id="tqNavigation">
+
+                <ul class="tq-nav-list">
+
+                    <li class="tq-nav-item">
+                        <a href="index.html" class="tq-nav-link">
+                            Home 1
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="home-2.html" class="tq-nav-link">
+                            Home 2
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="about.html" class="tq-nav-link active">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="products.html" class="tq-nav-link">
+                            Products
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="visualizer-gallery.html" class="tq-nav-link">
+                            Visualizer Gallery
+                        </a>
+                    </li>
+
+                    <li class="tq-nav-item">
+                        <a href="contact.html" class="tq-nav-link">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- DESKTOP ACTIONS -->
+            <div class="tq-header-actions">
+
+                <!-- DARK MODE -->
+                <button class="tq-icon-btn" id="tqDarkToggle" aria-label="Toggle dark mode" title="Dark Mode">
+
+                    <i data-lucide="moon" class="tq-moon-icon"></i>
+                    <i data-lucide="sun" class="tq-sun-icon"></i>
+
+                </button>
+
+
+                <!-- RTL MODE -->
+                <button class="tq-icon-btn" id="tqRtlToggle" aria-label="Toggle RTL mode" title="Toggle RTL">
+
+                    <i data-lucide="arrow-left-right"></i>
+
+                </button>
+
+
+                <!-- LOGIN -->
+                <a href="login.html" class="tq-login-btn">
+                    <span>Login</span>
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="tq-menu-toggle" id="tqMenuToggle" aria-label="Open menu" aria-expanded="false"
+                aria-controls="tqMobilePanel">
+
+                <i data-lucide="menu" class="tq-menu-icon"></i>
+                <i data-lucide="x" class="tq-close-icon"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE / TABLET MENU PANEL -->
+        <div class="tq-mobile-panel" id="tqMobilePanel">
+
+            <nav class="tq-mobile-navigation">
+
+                <ul class="tq-mobile-nav-list">
+
+                    <li>
+                        <a href="index.html">Home 1</a>
+                    </li>
+
+                    <li>
+                        <a href="home-2.html">Home 2</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html" class="active">About</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html">Products</a>
+                    </li>
+
+                    <li>
+                        <a href="visualizer-gallery.html">Visualizer Gallery</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- MOBILE ACTIONS -->
+            <div class="tq-mobile-actions">
+
+                <div class="tq-mobile-settings">
+
+                    <!-- DARK MODE -->
+                    <button class="tq-mobile-setting-btn" id="tqMobileDarkToggle">
+
+                        <i data-lucide="moon" class="tq-moon-icon"></i>
+                        <i data-lucide="sun" class="tq-sun-icon"></i>
+
+                        <span class="tq-dark-label">Dark Mode</span>
+
+                    </button>
+
+
+                    <!-- RTL MODE -->
+                    <button class="tq-mobile-setting-btn" id="tqMobileRtlToggle">
+
+                        <i data-lucide="arrow-left-right"></i>
+
+                        <span class="tq-rtl-label">RTL Mode</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- MOBILE LOGIN -->
+                <a href="login.html" class="tq-mobile-login">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- HEADER END -->
+
+
+    <!-- 01. ABOUT HERO -->
+    <section class="tq-about-hero">
+
+        <img src="images/about-hero.jpg" alt="Luxury modern interior with premium tiles" class="tq-about-hero-bg">
+
+        <div class="tq-about-hero-overlay"></div>
+
+        <div class="tq-about-hero-content">
+            <span class="tq-about-hero-label">GET TO KNOW US</span>
+
+            <h1>Where Every Surface<br> Tells a Story.</h1>
+
+            <p>
+                Discover the passion, purpose, and people behind
+                TERRAQUO's world of beautiful surfaces.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 02. OUR STORY -->
+    <section class="tq-story-section">
+
+        <div class="tq-story-container">
+
+            <div class="tq-story-image">
+                <img src="images/about-story.jpg" alt="Premium tile showroom interior">
+
+                <div class="tq-story-image-tag">
+                    <span>OUR JOURNEY</span>
+                    <strong>Designed Around You</strong>
+                </div>
+            </div>
+
+            <div class="tq-story-content">
+
+                <span class="tq-about-section-label">OUR STORY</span>
+
+                <h2>Built on a Passion for Beautiful Spaces.</h2>
+
+                <p>
+                    At TERRAQUO, we believe that every beautiful space
+                    begins with the right foundation. Our journey started
+                    with a simple idea — to make premium tiles and
+                    sanitaryware accessible to everyone.
+                </p>
+
+                <p>
+                    From elegant flooring to thoughtfully designed
+                    bathroom essentials, we bring together quality,
+                    craftsmanship, and timeless design to help you
+                    create spaces that feel truly yours.
+                </p>
+
+                <a href="products.html" class="tq-about-btn">
+                    Explore Our Collections
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 03. OUR ACHIEVEMENTS -->
+    <section class="tq-achievements-section">
+
+        <div class="tq-achievements-container">
+
+            <div class="tq-achievements-heading">
+                <span class="tq-about-section-label">OUR ACHIEVEMENTS</span>
+
+                <h2>Our Journey, Told Through Numbers.</h2>
+
+                <p>
+                    Every number represents our commitment to quality,
+                    customer satisfaction, and beautiful spaces.
+                </p>
+            </div>
+
+            <div class="tq-achievements-grid">
+
+                <div class="tq-achievement-item">
+                    <span class="tq-achievement-number">10+</span>
+                    <h3>Years of Experience</h3>
+                    <p>Bringing quality and design together.</p>
+                </div>
+
+                <div class="tq-achievement-item">
+                    <span class="tq-achievement-number">500+</span>
+                    <h3>Happy Customers</h3>
+                    <p>Building lasting customer relationships.</p>
+                </div>
+
+                <div class="tq-achievement-item">
+                    <span class="tq-achievement-number">200+</span>
+                    <h3>Product Collections</h3>
+                    <p>Options for every style and space.</p>
+                </div>
+
+                <div class="tq-achievement-item">
+                    <span class="tq-achievement-number">50+</span>
+                    <h3>Design Choices</h3>
+                    <p>Inspiring possibilities for your home.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 04. VISION & MISSION -->
+    <section class="tq-vision-section">
+
+        <div class="tq-vision-container">
+
+            <div class="tq-vision-heading">
+                <span class="tq-about-section-label">OUR PURPOSE</span>
+                <h2>Driven by Purpose.<br>Inspired by Design.</h2>
+            </div>
+
+            <div class="tq-vision-grid">
+
+                <div class="tq-vision-card tq-vision-card-one">
+
+                    <div class="tq-vision-icon">
+                        <i class="fa-regular fa-eye"></i>
+                    </div>
+
+                    <span>01 / OUR VISION</span>
+
+                    <h3>Creating a World of Beautiful Spaces.</h3>
+
+                    <p>
+                        To become a trusted destination for premium
+                        tiles and sanitaryware, inspiring people to
+                        transform everyday spaces into timeless
+                        expressions of style.
+                    </p>
+
+                </div>
+
+                <div class="tq-vision-card tq-vision-card-two">
+
+                    <div class="tq-vision-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <span>02 / OUR MISSION</span>
+
+                    <h3>Quality, Design, and Trust in Every Choice.</h3>
+
+                    <p>
+                        To provide thoughtfully selected products,
+                        dependable guidance, and a seamless showroom
+                        experience that helps every customer make
+                        confident design decisions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 05. OUR CORE VALUES -->
+    <section class="tq-values-section">
+
+        <div class="tq-values-container">
+
+            <div class="tq-values-heading">
+                <span class="tq-about-section-label">WHAT WE BELIEVE</span>
+                <h2>The Values Behind Everything We Do.</h2>
+                <p>
+                    Our values guide the way we select products,
+                    serve customers, and build lasting relationships.
+                </p>
+            </div>
+
+            <div class="tq-values-list">
+
+                <div class="tq-value-item">
+                    <span class="tq-value-number">01</span>
+                    <div>
+                        <h3>Quality First</h3>
+                        <p>
+                            We focus on products that bring lasting
+                            value, reliability, and finish.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="tq-value-item">
+                    <span class="tq-value-number">02</span>
+                    <div>
+                        <h3>Customer Focus</h3>
+                        <p>
+                            We listen, understand, and guide every
+                            customer with care.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="tq-value-item">
+                    <span class="tq-value-number">03</span>
+                    <div>
+                        <h3>Design Excellence</h3>
+                        <p>
+                            We celebrate thoughtful designs that
+                            make every space special.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+                <div class="tq-value-item">
+                    <span class="tq-value-number">04</span>
+                    <div>
+                        <h3>Honest Guidance</h3>
+                        <p>
+                            We believe in transparent communication
+                            and helping customers choose confidently.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 06. WHY CHOOSE TERRAQUO -->
+    <section class="tq-why-about-section">
+
+        <div class="tq-why-about-container">
+
+            <div class="tq-why-about-image">
+                <img src="images/about-why.jpg" alt="Premium modern tile and bathroom display">
+
+                <div class="tq-why-image-caption">
+                    <span>THE TERRAQUO EXPERIENCE</span>
+                    <strong>Thoughtful Choices. Beautiful Results.</strong>
+                </div>
+            </div>
+
+            <div class="tq-why-about-content">
+
+                <span class="tq-about-section-label">WHY TERRAQUO</span>
+
+                <h2>A Better Way to Choose Your Surfaces.</h2>
+
+                <p>
+                    Choosing tiles and sanitaryware is an important
+                    part of creating your dream space. We make that
+                    experience easier with the right products and guidance.
+                </p>
+
+                <div class="tq-why-point">
+                    <span><i class="fa-solid fa-check"></i></span>
+                    <div>
+                        <h3>Curated Product Selection</h3>
+                        <p>Explore thoughtfully selected designs and finishes.</p>
+                    </div>
+                </div>
+
+                <div class="tq-why-point">
+                    <span><i class="fa-solid fa-check"></i></span>
+                    <div>
+                        <h3>Expert Assistance</h3>
+                        <p>Get helpful guidance to make informed choices.</p>
+                    </div>
+                </div>
+
+                <div class="tq-why-point">
+                    <span><i class="fa-solid fa-check"></i></span>
+                    <div>
+                        <h3>Solutions for Every Space</h3>
+                        <p>Find suitable options for different rooms and styles.</p>
+                    </div>
+                </div>
+
+                <div class="tq-why-point">
+                    <span><i class="fa-solid fa-check"></i></span>
+                    <div>
+                        <h3>Customer-Centred Service</h3>
+                        <p>Enjoy a friendly and supportive showroom experience.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 07. OUR TEAM -->
+    <section class="tq-team-section">
+
+        <div class="tq-team-container">
+
+            <div class="tq-team-heading">
+                <span class="tq-about-section-label">MEET OUR PEOPLE</span>
+
+                <h2>The People Behind TERRAQUO.</h2>
+
+                <p>
+                    A dedicated team bringing product knowledge,
+                    design ideas, and customer care together.
+                </p>
+            </div>
+
+            <div class="tq-team-grid">
+
+                <div class="tq-team-card">
+                    <div class="tq-team-image">
+                        <img src="images/team-1.jpg" alt="Showroom Manager">
+                    </div>
+                    <div class="tq-team-info">
+                        <span>SHOWROOM MANAGEMENT</span>
+                        <h3>Vikash R</h3>
+                        <p>Showroom Manager</p>
+                    </div>
+                </div>
+
+                <div class="tq-team-card">
+                    <div class="tq-team-image">
+                        <img src="images/team-2.jpg" alt="Design Consultant">
+                    </div>
+                    <div class="tq-team-info">
+                        <span>DESIGN & GUIDANCE</span>
+                        <h3>Leshika M</h3>
+                        <p>Design Consultant</p>
+                    </div>
+                </div>
+
+                <div class="tq-team-card">
+                    <div class="tq-team-image">
+                        <img src="images/team-3.jpg" alt="Sales Executive">
+                    </div>
+                    <div class="tq-team-info">
+                        <span>CUSTOMER SUPPORT</span>
+                        <h3>Sanjay K</h3>
+                        <p>Sales Executive</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 08. FINAL CTA -->
+    <section class="tq-about-cta">
+
+        <div class="tq-about-cta-container">
+
+            <div class="tq-about-cta-content">
+
+                <span class="tq-about-section-label">LET'S BUILD SOMETHING BEAUTIFUL</span>
+
+                <h2>Your Space Deserves the Right Foundation.</h2>
+
+                <p>
+                    Explore our collections and let our team help
+                    you find the perfect finishing touch for your space.
+                </p>
+
+                <div class="tq-about-cta-buttons">
+                    <a href="products.html" class="tq-about-btn">
+                        Explore Products
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="contact.html" class="tq-about-btn tq-about-btn-outline">
+                        Get in Touch
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="tq-about-cta-image">
+                <img src="images/about-cta.jpg" alt="Elegant contemporary interior">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+     FOOTER START
+============================== -->
+
+    <footer class="tq-footer">
+
+        <div class="tq-footer-container">
+
+            <div class="tq-footer-main">
+
+                <!-- BRAND COLUMN -->
+                <div class="tq-footer-brand">
+
+                    <a href="index.html" class="tq-footer-logo">
+                        <img src="images/logo-white.png" alt="TERRAQUO Logo">
+                    </a>
+
+                    <p class="tq-footer-description">
+                        Transform your spaces with premium tiles,
+                        elegant surfaces and modern sanitaryware.
+                        Discover quality and style that redefine
+                        every corner of your home.
+                    </p>
+
+                    <div class="tq-footer-socials">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="Pinterest">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="tq-footer-column">
+
+                    <h3 class="tq-footer-title">Quick Links</h3>
+
+                    <ul class="tq-footer-links">
+
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home-2.html">Home 2</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="visualizer-gallery.html">Visualizer Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- COLLECTIONS -->
+                <div class="tq-footer-column">
+
+                    <h3 class="tq-footer-title">Our Collections</h3>
+
+                    <ul class="tq-footer-links">
+
+                        <li><a href="products.html">Floor Tiles</a></li>
+                        <li><a href="products.html">Wall Tiles</a></li>
+                        <li><a href="products.html">Marble & Stone</a></li>
+                        <li><a href="products.html">Kitchen Tiles</a></li>
+                        <li><a href="products.html">Bathroom Tiles</a></li>
+                        <li><a href="products.html">Sanitaryware</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT COLUMN -->
+                <div class="tq-footer-column tq-footer-contact">
+
+                    <h3 class="tq-footer-title">Get In Touch</h3>
+
+                    <ul class="tq-contact-list">
+
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>
+                                Your Showroom Address,<br>
+                                Your City, Your State
+                            </span>
+                        </li>
+
+                        <li>
+                            <i data-lucide="phone"></i>
+                            <a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a>
+                        </li>
+
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:info@terraquo.com">
+                                info@terraquo.com
+                            </a>
+                        </li>
+
+                        <li>
+                            <i data-lucide="clock"></i>
+                            <span>
+                                Mon - Sat: 9:00 AM - 8:00 PM
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="tq-footer-bottom">
+
+                <p>
+                    © 2026 TERRAQUO. All Rights Reserved.
+                </p>
+
+                <div class="tq-footer-bottom-links">
+
+                    <a href="#">Privacy Policy</a>
+
+                    <span></span>
+
+                    <a href="#">Terms & Conditions</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- FOOTER END -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
