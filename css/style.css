@@ -24219,6 +24219,64 @@ html[dir="rtl"] .tq-contact-map-details>.tq-map-details-top {
     }
 }
 
+/* HOME 1 TESTIMONIALS: SHOW FOUR CARDS IN A 2x2 IPAD MINI GRID */
+@media (min-width: 600px) and (max-width: 900px) {
+    .tq-testimonial-section .tq-testimonial-slider {
+        display: block;
+    }
+
+    .tq-testimonial-section .tq-testimonial-arrow,
+    .tq-testimonial-section .tq-testimonial-dots {
+        display: none;
+    }
+
+    .tq-testimonial-section .tq-testimonial-viewport {
+        overflow: visible;
+    }
+
+    .tq-testimonial-section .tq-testimonial-track {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        transform: none !important;
+        will-change: auto;
+    }
+
+    .tq-testimonial-section .tq-testimonial-card {
+        width: 100%;
+        min-width: 0;
+        flex: none;
+    }
+}
+
+/* HOME 1 TESTIMONIALS: TWO CARDS PER SLIDE ON IPAD PRO */
+@media (min-width: 901px) and (max-width: 1024px) {
+    .tq-testimonial-section .tq-testimonial-slider {
+        grid-template-columns: 40px minmax(0, 1fr) 40px;
+        gap: 12px;
+    }
+
+    .tq-testimonial-section .tq-testimonial-viewport {
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .tq-testimonial-section .tq-testimonial-track {
+        gap: 18px;
+    }
+
+    .tq-testimonial-section .tq-testimonial-card {
+        flex: 0 0 calc((100% - 18px) / 2);
+        min-width: 0;
+        padding: 18px;
+    }
+
+    .tq-testimonial-section .tq-testimonial-arrow {
+        width: 40px;
+        height: 40px;
+    }
+}
+
 /* IPAD MINI: FIT ALL PRODUCT COMPARISON COLUMNS */
 @media (min-width: 600px) and (max-width: 900px) {
     .tq-compare-section .tq-compare-table {
@@ -24559,5 +24617,491 @@ html[dir="rtl"] .tq-contact-map-details>.tq-map-details-top {
 
     .tq-testimonials-section .tq-gallery-testimonial-review {
         min-height: 0;
+    }
+}
+
+/* VISUALIZER GALLERY: PHONE LAYOUT */
+@media (max-width: 480px) {
+    .tq-visualizer-gallery-page .tq-about-hero {
+        min-height: 360px;
+        padding: 42px 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-about-hero-content {
+        width: calc(100% - 36px);
+        max-width: 520px;
+        padding: 12px 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-about-hero-label {
+        margin-bottom: 14px;
+        font-size: 10px;
+        letter-spacing: 1.8px;
+    }
+
+    .tq-visualizer-gallery-page .tq-about-hero-content h1 {
+        margin-bottom: 14px;
+        font-size: clamp(30px, 8vw, 38px);
+        line-height: 1.12;
+    }
+
+    .tq-visualizer-gallery-page .tq-about-hero-content p {
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-explorer,
+    .tq-visualizer-gallery-page .tq-interactive-section,
+    .tq-visualizer-gallery-page .tq-how-it-works,
+    .tq-visualizer-gallery-page .tq-testimonials-section,
+    .tq-visualizer-gallery-page .tq-showroom-visit {
+        padding: 48px 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-container,
+    .tq-visualizer-gallery-page .tq-interactive-container,
+    .tq-visualizer-gallery-page .tq-how-container,
+    .tq-visualizer-gallery-page .tq-testimonials-container,
+    .tq-visualizer-gallery-page .tq-showroom-container {
+        width: calc(100% - 32px);
+        max-width: 560px;
+        min-width: 0;
+        margin-inline: auto;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-container,
+    .tq-visualizer-gallery-page .tq-interactive-container,
+    .tq-visualizer-gallery-page .tq-showroom-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-sidebar,
+    .tq-visualizer-gallery-page .tq-space-main,
+    .tq-visualizer-gallery-page .tq-interactive-content,
+    .tq-visualizer-gallery-page .tq-visualizer-workspace,
+    .tq-visualizer-gallery-page .tq-showroom-content,
+    .tq-visualizer-gallery-page .tq-showroom-visual {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-heading,
+    .tq-visualizer-gallery-page .tq-interactive-heading,
+    .tq-visualizer-gallery-page .tq-how-heading h2,
+    .tq-visualizer-gallery-page .tq-testimonials-heading h2,
+    .tq-visualizer-gallery-page .tq-showroom-heading {
+        font-size: clamp(27px, 7.5vw, 34px);
+        line-height: 1.15;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-description,
+    .tq-visualizer-gallery-page .tq-interactive-description,
+    .tq-visualizer-gallery-page .tq-how-heading p,
+    .tq-visualizer-gallery-page .tq-testimonials-heading p,
+    .tq-visualizer-gallery-page .tq-showroom-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .tq-visualizer-gallery-page .tq-room-selector {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .tq-visualizer-gallery-page .tq-room-option {
+        min-width: 0;
+        min-height: 50px;
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .tq-visualizer-gallery-page .tq-room-name {
+        min-width: 0;
+        font-size: 12px;
+        line-height: 1.25;
+        white-space: normal;
+    }
+
+    .tq-visualizer-gallery-page .tq-room-count {
+        display: none;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-image-wrapper {
+        height: clamp(250px, 78vw, 360px);
+        border-radius: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-image-label {
+        top: 10px;
+        left: 10px;
+        bottom: auto;
+        max-width: calc(100% - 20px);
+        padding: 7px 9px;
+        gap: 5px;
+        font-size: 11px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-nav {
+        width: 38px;
+        height: 38px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-prev {
+        left: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-next {
+        right: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-image-bottom {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        gap: 8px;
+    }
+
+    .tq-visualizer-gallery-page .tq-try-visualizer {
+        min-height: 40px;
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-thumbnails {
+        min-width: 0;
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 10px;
+        overflow-x: auto;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-thumb {
+        width: 68px;
+        height: 54px;
+        flex: 0 0 68px;
+    }
+
+    .tq-visualizer-gallery-page .tq-thumb-scroll {
+        display: none;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-scene {
+        height: clamp(300px, 88vw, 390px);
+        border-radius: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-toolbar {
+        top: 8px;
+        left: 8px;
+        right: 8px;
+        width: auto;
+        padding: 4px;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 4px;
+        transform: none;
+    }
+
+    .tq-visualizer-gallery-page .tq-tool-btn {
+        min-height: 48px;
+        padding: 4px 2px;
+        gap: 3px;
+        font-size: 9px;
+        line-height: 1.1;
+    }
+
+    .tq-visualizer-gallery-page .tq-tool-btn i {
+        width: 17px;
+        height: 17px;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-hotspot {
+        padding: 7px 9px;
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-wall-hotspot {
+        top: 35%;
+        right: 8px;
+    }
+
+    .tq-visualizer-gallery-page .tq-floor-hotspot {
+        left: 8px;
+        bottom: 25%;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-tool-panel {
+        top: 62px;
+        left: 9px;
+        right: 9px;
+        width: auto;
+        max-width: none;
+        max-height: calc(100% - 125px);
+        padding: 12px;
+        transform: none;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-tool-panel.open {
+        transform: none;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-swatches {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        width: auto;
+        max-width: none;
+        justify-content: space-between;
+        gap: 5px;
+        padding: 5px;
+        transform: none;
+    }
+
+    .tq-visualizer-gallery-page .tq-swatch-arrow {
+        width: 26px;
+        height: 32px;
+    }
+
+    .tq-visualizer-gallery-page .tq-swatch-list {
+        min-width: 0;
+        gap: 5px;
+    }
+
+    .tq-visualizer-gallery-page .tq-swatch {
+        width: 34px;
+        height: 34px;
+        flex: 0 0 34px;
+    }
+
+    .tq-visualizer-gallery-page .tq-step-icon {
+        width: 38px;
+        height: 38px;
+        flex: 0 0 38px;
+    }
+
+    .tq-visualizer-gallery-page .tq-visualizer-step {
+        min-width: 0;
+        font-size: 12px;
+    }
+
+    .tq-visualizer-gallery-page .tq-open-visualizer {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .tq-visualizer-gallery-page .tq-process-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .tq-visualizer-gallery-page .tq-process-image {
+        height: clamp(180px, 58vw, 230px);
+    }
+
+    .tq-visualizer-gallery-page .tq-process-content {
+        padding: 16px 8px 42px;
+    }
+
+    .tq-visualizer-gallery-page .tq-process-content h3 {
+        font-size: 19px;
+    }
+
+    .tq-visualizer-gallery-page .tq-process-content p {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .tq-visualizer-gallery-page .tq-how-cta {
+        margin-top: 24px;
+        padding: 18px 16px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .tq-visualizer-gallery-page .tq-how-cta-content h3 {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    .tq-visualizer-gallery-page .tq-how-cta-btn {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonials-heading {
+        margin-bottom: 28px;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonial-image {
+        height: 185px;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonial-content {
+        padding: 18px 12px 12px;
+    }
+
+    .tq-visualizer-gallery-page .tq-gallery-testimonial-review {
+        margin-bottom: 18px;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonial-customer {
+        gap: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-customer-avatar {
+        width: 44px;
+        height: 44px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-container {
+        min-height: 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-content {
+        padding: 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-eyebrow {
+        gap: 8px;
+        margin-bottom: 14px;
+        font-size: 10px;
+        letter-spacing: 1.4px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-eyebrow::after {
+        width: 32px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-benefits {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-benefit {
+        min-width: 0;
+        min-height: 58px;
+        gap: 7px;
+        padding: 7px;
+        font-size: 11px;
+        line-height: 1.25;
+    }
+
+    .tq-visualizer-gallery-page .tq-benefit-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .tq-visualizer-gallery-page .tq-benefit-icon i {
+        width: 19px;
+        height: 19px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-actions {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-primary-btn,
+    .tq-visualizer-gallery-page .tq-showroom-secondary-btn {
+        width: 100%;
+        min-width: 0;
+        min-height: 48px;
+        padding: 8px 10px;
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-visual {
+        min-height: 250px;
+        height: 250px;
+        border-radius: 72px 6px 6px 6px;
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-brand {
+        left: 50%;
+        right: auto;
+        width: calc(100% - 28px);
+        min-width: 0;
+        transform: translate(-50%, -50%);
+    }
+
+    .tq-visualizer-gallery-page .tq-showroom-brand h3 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 360px) {
+    .tq-visualizer-gallery-page .tq-room-option {
+        padding: 7px 6px;
+        gap: 4px;
+    }
+
+    .tq-visualizer-gallery-page .tq-room-option > i:first-child {
+        width: 16px;
+        height: 16px;
+    }
+
+    .tq-visualizer-gallery-page .tq-room-name {
+        font-size: 11px;
+    }
+
+    .tq-visualizer-gallery-page .tq-tool-btn {
+        font-size: 8px;
+    }
+
+    .tq-visualizer-gallery-page .tq-swatch {
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
+    }
+}
+
+/* VISUALIZER GALLERY MOBILE: MATCH OUTDOOR FILTER AND FIX THUMBNAILS/REVIEWS */
+@media (max-width: 480px) {
+    .tq-visualizer-gallery-page .tq-room-selector .tq-room-option:last-child {
+        grid-column: 1 / -1;
+        justify-self: stretch;
+        width: 100%;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-thumbnails {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tq-visualizer-gallery-page .tq-space-thumb {
+        width: 68px;
+        height: 58px;
+        flex: 0 0 68px;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonials-section .tq-testimonial-slider {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        overflow: visible;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonials-section .tq-testimonial-track {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tq-visualizer-gallery-page .tq-testimonials-section .tq-testimonial-card {
+        width: 100%;
+        min-width: 0;
     }
 }
