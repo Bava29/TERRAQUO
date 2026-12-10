@@ -460,7 +460,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Number of cards visible at once
     function getVisibleCards() {
-        return 3;
+        return window.matchMedia("(min-width: 901px) and (max-width: 1024px)").matches
+            ? 2
+            : 3;
+    }
+
+    function getSlideStep() {
+        return getVisibleCards() === 2 ? 2 : 1;
     }
 
 
@@ -468,7 +474,7 @@ document.addEventListener("DOMContentLoaded", function () {
     function getMaxIndex() {
         return Math.max(
             0,
-            cards.length - getVisibleCards()
+            Math.ceil((cards.length - getVisibleCards()) / getSlideStep())
         );
     }
 
@@ -482,7 +488,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const cardWidth = cards[0].getBoundingClientRect().width;
 
-        const offset = currentIndex * (cardWidth + gap);
+        const offset = currentIndex * getSlideStep() * (cardWidth + gap);
 
         const isRTL =
             document.documentElement.dir === "rtl";
