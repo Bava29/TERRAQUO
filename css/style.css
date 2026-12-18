@@ -18458,25 +18458,32 @@ html[dir="rtl"] .tq-map-directions-btn {
 
     .tq-h2-why-visual {
         width: 100%;
-        min-height: 350px;
+        height: 450px;
+        min-height: 450px;
     }
 
     .tq-h2-why-main-image {
-        width: 90%;
+        width: 88%;
         height: 340px;
     }
 
     .tq-h2-why-small-image {
-        width: 48%;
+        left: 0;
+        bottom: 72px;
+        width: 44%;
         height: 145px;
     }
 
     .tq-h2-why-image-label {
-        left: 0;
-        bottom: 5px;
-        max-width: 85%;
+        right: 0;
+        bottom: 0;
+        max-width: 96%;
         padding: 10px;
         gap: 8px;
+    }
+
+    .tq-h2-why-image-outline {
+        display: none;
     }
 
     .tq-h2-why-image-label h4 {
@@ -18821,6 +18828,18 @@ html[dir="rtl"] .tq-map-directions-btn {
 ===================================================== */
 
 @media (max-width: 380px) {
+
+    .tq-home2-hero,
+    .tq-home2-slider,
+    .tq-home2-slide {
+        height: 650px;
+        min-height: 650px;
+    }
+
+    .tq-home2-content {
+        padding-top: 18px;
+        padding-bottom: 110px;
+    }
 
     .tq-home2-content {
         padding-left: 16px;
@@ -23725,6 +23744,10 @@ html[dir="rtl"] .tq-contact-map-details>.tq-map-details-top {
     .tq-team-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         max-width: 100%;
+    }
+
+    .tq-team-image {
+        height: 330px;
     }
 
     .tq-team-grid > .tq-team-card:last-child {
